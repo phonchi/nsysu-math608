@@ -17,8 +17,6 @@ The dates are provisional. Everything marked *to be determined* will be announce
 {% for w in site.data.weeks %}{% assign lec = site.lectures | where: "week", w.n | first %}{% capture art %}art/week{{ w.n }}.svg{% endcapture %}<div class="wk" style="--hero-a:{{ w.a }};--hero-b:{{ w.b }}"><a class="wk-t" href="{{ site.selfstudy }}/week{{ w.n }}.html" tabindex="-1" aria-hidden="true">{% include {{ art }} %}</a><div><small>Week {{ w.n }}, {% assign off = site.data.calendar.wednesday_offset | times: 86400 %}{{ lec.date | date: "%-d %B" }} and {{ lec.date | date: "%s" | plus: off | date: "%-d %B" }}</small><h3>{{ w.question }}</h3><p>{{ w.tools }}</p></div><div class="wk-l"><a class="main" href="{{ site.selfstudy }}/week{{ w.n }}.html">Chapter {{ w.n }}</a>{% if w.n < 7 %}<a href="{{ site.selfstudy }}/lab{{ w.n }}.html">Lab {{ w.n }}</a>{% endif %}</div></div>
 {% endfor %}</div>
 
-Join our [Facebook Group](https://www.facebook.com/groups/464200246458564) for discussion and timely notices.
-
 <div class="notice" markdown="1">
 
 ## Before you enrol
