@@ -9734,19 +9734,18 @@ studies with some p &lt;= 0.05/20: 0.04815
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>Practice (10 minutes)</h2>
-<p>Work alone, in your <code>bridge-lab</code> (<code>uv run python</code>). Nothing is handed in. <strong>Saturdays against Sundays in 2019.</strong></p>
-<div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">src.bridge</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_hourly</span><span class="p">,</span> <span class="n">daily_totals</span>
-<span class="n">d</span> <span class="o">=</span> <span class="n">daily_totals</span><span class="p">(</span><span class="n">load_hourly</span><span class="p">());</span> <span class="n">d</span> <span class="o">=</span> <span class="n">d</span><span class="p">[(</span><span class="n">d</span><span class="o">.</span><span class="n">hours_missing</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">date</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">year</span> <span class="o">==</span> <span class="mi">2019</span><span class="p">)]</span>
-<span class="n">sat</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="n">d</span><span class="o">.</span><span class="n">date</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">day_of_week</span> <span class="o">==</span> <span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">total</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
-<span class="n">sun</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="n">d</span><span class="o">.</span><span class="n">date</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">day_of_week</span> <span class="o">==</span> <span class="mi">6</span><span class="p">]</span><span class="o">.</span><span class="n">total</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
-<span class="n">both</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">sat</span><span class="p">,</span> <span class="n">sun</span><span class="p">]</span>                                             <span class="c1"># all values, Saturdays first</span>
-<span class="n">is_sat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="nb">bool</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sun</span><span class="p">),</span> <span class="nb">bool</span><span class="p">)]</span>  <span class="c1"># True for Saturdays</span>
+<p>An AI compared <strong>Saturdays and Sundays in 2019</strong> and sent this. <code>sat</code> and <code>sun</code> hold the daily counts of 52 Saturdays and 51 Sundays. There are <strong>three mistakes</strong>. Work alone. Nothing is handed in.</p>
+<div class="highlight"><pre><span></span><span class="n">both</span>   <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">sun</span><span class="p">,</span> <span class="n">sat</span><span class="p">]</span>                      <span class="c1"># all 103 values in one vector</span>
+<span class="n">is_sat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sun</span><span class="p">),</span> <span class="nb">bool</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="nb">bool</span><span class="p">)]</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">gap2</span><span class="p">(</span><span class="n">m</span><span class="p">):</span> <span class="k">return</span> <span class="n">both</span><span class="p">[</span><span class="n">m</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="n">both</span><span class="p">[</span><span class="o">~</span><span class="n">m</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">gap</span>  <span class="o">=</span> <span class="n">gap2</span><span class="p">(</span><span class="n">is_sat</span><span class="p">)</span>
+<span class="n">null</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">gap2</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">permutation</span><span class="p">(</span><span class="n">is_sat</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2000</span><span class="p">)])</span>
+<span class="n">p</span>    <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">null</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">gap</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="mi">2001</span>
+<span class="n">boot</span> <span class="o">=</span> <span class="n">sat</span><span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">52</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">5000</span><span class="p">,</span> <span class="mi">520</span><span class="p">))]</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
+<p><em>"Saturday minus Sunday is -56 crossings, with p about 0.8. So both days are <strong>equally busy</strong>. The 95% interval for the Saturday mean is narrow, so the result is precise."</em></p>
 <ol>
-<li><strong>Guess first:</strong> which day is busier, and is the difference more than luck?</li>
-<li>Compute the difference of the means. Shuffle <code>is_sat</code> 2,000 times: what is the p-value?</li>
-<li>Compute a bootstrap 95% interval for the Saturday mean.</li>
+<li>Find the three mistakes. For each one, name a check that shows it.</li>
 <li>Write one sentence for a report, as strong as the evidence and no stronger.</li>
 </ol>
 </div>
@@ -9773,15 +9772,10 @@ studies with some p &lt;= 0.05/20: 0.04815
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="mi">2027</span><span class="p">)</span>
-<span class="n">both</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">sat</span><span class="p">,</span> <span class="n">sun</span><span class="p">]</span>                                          <span class="c1"># all values, Saturdays first</span>
-<span class="n">is_sat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">r_</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="nb">bool</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sun</span><span class="p">),</span> <span class="nb">bool</span><span class="p">)]</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">gap2</span><span class="p">(</span><span class="n">labels</span><span class="p">):</span>
-    <span class="k">return</span> <span class="n">both</span><span class="p">[</span><span class="n">labels</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="n">both</span><span class="p">[</span><span class="o">~</span><span class="n">labels</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
-<span class="n">null</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">gap2</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">permutation</span><span class="p">(</span><span class="n">is_sat</span><span class="p">))</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2000</span><span class="p">)])</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="s2">"Saturdays,"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">sun</span><span class="p">),</span> <span class="s2">"Sundays.   Saturday minus Sunday:"</span><span class="p">,</span> <span class="n">gap2</span><span class="p">(</span><span class="n">is_sat</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"p-value:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="mi">1</span> <span class="o">+</span> <span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">null</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">gap2</span><span class="p">(</span><span class="n">is_sat</span><span class="p">)))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="mi">2001</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-<span class="n">boot</span> <span class="o">=</span> <span class="n">sat</span><span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">5000</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">)))]</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"95</span><span class="si">% i</span><span class="s2">nterval for the Saturday mean:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="n">boot</span><span class="p">,</span> <span class="p">[</span><span class="mf">.025</span><span class="p">,</span> <span class="mf">.975</span><span class="p">])</span><span class="o">.</span><span class="n">round</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sat</span><span class="p">),</span> <span class="s2">"Saturdays, mean"</span><span class="p">,</span> <span class="n">sat</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="s2">"  "</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">sun</span><span class="p">),</span> <span class="s2">"Sundays, mean"</span><span class="p">,</span> <span class="n">sun</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+<span class="k">for</span> <span class="n">size</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">52</span><span class="p">,</span> <span class="mi">520</span><span class="p">):</span>
+    <span class="n">boot</span> <span class="o">=</span> <span class="n">sat</span><span class="p">[</span><span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">52</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="p">(</span><span class="mi">5000</span><span class="p">,</span> <span class="n">size</span><span class="p">))]</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"resamples of"</span><span class="p">,</span> <span class="n">size</span><span class="p">,</span> <span class="s2">"values: interval"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="n">boot</span><span class="p">,</span> <span class="p">[</span><span class="mf">.025</span><span class="p">,</span> <span class="mf">.975</span><span class="p">])</span><span class="o">.</span><span class="n">round</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -9794,9 +9788,9 @@ studies with some p &lt;= 0.05/20: 0.04815
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>52 Saturdays, 51 Sundays.   Saturday minus Sunday: 55.7
-p-value: 0.77
-95% interval for the Saturday mean: [1586. 2097.]
+<pre>52 Saturdays, mean 1845.1    51 Sundays, mean 1789.4
+resamples of 52 values: interval [1586. 2106.]
+resamples of 520 values: interval [1764. 1925.]
 </pre>
 </div>
 </div>
@@ -9810,8 +9804,9 @@ p-value: 0.77
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li><strong>A sentence:</strong> "In 2019 Saturdays had on average 56 more recorded crossings than Sundays. Dealing the labels again gives a difference of this size in about three of four of the cases, so this test does not separate the two days."</li>
-<li>Not: "Saturdays and Sundays are equally busy."</li>
+<li><strong>Labels:</strong> the Sundays come first, and the code calls them Saturdays. Check: compute the two means directly.</li>
+<li><strong>Size:</strong> a resample has as many values as the sample, 52 and not 520.</li>
+<li><strong>Words:</strong> a large p-value does not show "equally busy". Better: "In 2019 Saturdays had on average 56 more crossings than Sundays. Shuffled labels give such a difference in three of four cases, so these data do not separate the two days."</li>
 </ul>
 </div>
 </div>
@@ -9896,6 +9891,44 @@ p-value: 0.77
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What do I still learn, if an AI can do it?</h2>
+<table>
+<thead>
+<tr>
+<th>Be able to do it yourself</th>
+<th>Be able to read it</th>
+<th>Give it to an AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>say what "only luck" would look like here</td>
+<td>the loop of a bootstrap</td>
+<td>writing the loops</td>
+</tr>
+<tr>
+<td>six cards by hand, one resample of five values</td>
+<td>the loop of a shuffle test</td>
+<td>the plots</td>
+</tr>
+<tr>
+<td>count how many comparisons were tried</td>
+<td>a p-value in a report</td>
+<td>other sample sizes and seeds</td>
+</tr>
+</tbody>
+</table>
+<div class="key">The code of a test is ten lines. Whether these are the right ten lines depends on <strong>how the data came about</strong>.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c141">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>Week 4 in one page</h2>
 <div class="two even top"><div>
 <ul>
@@ -9911,7 +9944,6 @@ p-value: 0.77
 <li><strong>Review (30 minutes):</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/week4.html">week 4 chapter</a>: confidence intervals, bootstrap, permutation tests</li>
 <li><strong>From zero:</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/chance.html">Chance from zero</a></li>
 <li><strong>Optional practice:</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/lab4.html">Lab 4</a></li>
-<li>The chapter also has an optional section on distances in many dimensions.</li>
 <li><strong>Next class: Monday 29 March (provisional).</strong> Week 5: did I fool myself?</li>
 </ul>
 </div></div>
@@ -9984,6 +10016,7 @@ body.rise-enabled .reveal section:has(.tight) .CodeMirror,body.rise-enabled .rev
 /* coloured code inside a dark box: light text, readable comments */
 .reveal .jp-MarkdownOutput pre span:not(.add):not(.del):not(.dim),.reveal .text_cell_render pre span:not(.add):not(.del):not(.dim){color:inherit!important;background:none!important}
 .reveal .jp-MarkdownOutput pre span[class^="c"]:not(.cm-variable):not(.cm-keyword):not(.cm-def),.reveal .text_cell_render pre .cm-comment{color:#9fd3b4!important}
+:is(#none-a#none-b#none-c,html) :is(pre,code),:is(#none-a#none-b#none-c,html) :is(pre,code) *{font-variant-ligatures:none!important;font-feature-settings:'calt' 0,'liga' 0!important}
 </style></body>
 <script>
 require(

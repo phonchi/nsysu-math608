@@ -10176,19 +10176,34 @@ mean_7      MAE rises by  -0.4
 <td>one class is rare</td>
 <td>compare with "always say no"</td>
 </tr>
-<tr>
-<td>every new feature helps a little</td>
-<td>you tune on the same folds again and again</td>
-<td>keep a final period closed</td>
-</tr>
 </tbody>
 </table>
-<div class="key">A quick test: shuffle the target and run <strong>everything</strong> again. If the score still beats the baseline every time, the procedure leaks.</div>
+<div class="key">A quick test: shuffle the target and run <strong>everything</strong> again. If the score still beats the baseline every time, look for a leak.</div>
+<p><strong>An AI wrote the evaluation?</strong> Look for three things: where <code>fit</code> is called, whether the split matches the use, and what the shuffled target gives.</p>
 </div>
 </div>
 </div>
 </div></section></section><section><section>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>Which sentence do the data support?</h2>
+<p>An AI wrote this paragraph for a report. The two numbers are right.</p>
+<blockquote>
+<p>(1) In 2019 the mean count at 08:00 was 539.3 on weekdays and 73.5 at weekends. (2) The bridge is therefore used mainly by commuters. (3) Fewer people cross at 08:00 on a weekend because they sleep longer. (4) The same is true for the other bridges of the city.</p>
+</blockquote>
+<div class="ask">For each sentence: supported by the numbers? Or does it need <strong>another calculation</strong>, or <strong>other data</strong>?</div>
+<ul>
+<li>The style is the same in all four sentences. Only the evidence is different.</li>
+</ul>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10200,7 +10215,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10213,7 +10228,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c139">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10224,7 +10239,45 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What do I still learn, if an AI can do it?</h2>
+<table>
+<thead>
+<tr>
+<th>Be able to do it yourself</th>
+<th>Be able to read it</th>
+<th>Give it to an AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ask: is this known when we predict?</td>
+<td>a pipeline</td>
+<td>trying many settings</td>
+</tr>
+<tr>
+<td>choose the baseline and the split</td>
+<td>a cross-validation</td>
+<td>plots of the errors</td>
+</tr>
+<tr>
+<td>decide which score to report</td>
+<td>an importance plot</td>
+<td>rewriting code as a pipeline</td>
+</tr>
+</tbody>
+</table>
+<div class="key">A leak can make a score <strong>look</strong> better. So an AI that is asked for a better score may well deliver a leak.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c142">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10316,6 +10369,7 @@ body.rise-enabled .reveal section:has(.tight) .CodeMirror,body.rise-enabled .rev
 /* coloured code inside a dark box: light text, readable comments */
 .reveal .jp-MarkdownOutput pre span:not(.add):not(.del):not(.dim),.reveal .text_cell_render pre span:not(.add):not(.del):not(.dim){color:inherit!important;background:none!important}
 .reveal .jp-MarkdownOutput pre span[class^="c"]:not(.cm-variable):not(.cm-keyword):not(.cm-def),.reveal .text_cell_render pre .cm-comment{color:#9fd3b4!important}
+:is(#none-a#none-b#none-c,html) :is(pre,code),:is(#none-a#none-b#none-c,html) :is(pre,code) *{font-variant-ligatures:none!important;font-feature-settings:'calt' 0,'liga' 0!important}
 </style></body>
 <script>
 require(

@@ -8773,7 +8773,7 @@ git<span class="w"> </span>log<span class="w"> </span>--oneline
 A  .gitignore
 A  AGENTS.md
 A  README.md
-078b3b0 Start from the course project
+6e82918 Start from the course project
 </pre>
 </div>
 </div>
@@ -9001,8 +9001,8 @@ git<span class="w"> </span>log<span class="w"> </span>--oneline
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>ffb7f5a Show 2019, the last full year before the pandemic
-078b3b0 Start from the course project
+<pre>0f8b5eb Show 2019, the last full year before the pandemic
+6e82918 Start from the course project
 </pre>
 </div>
 </div>
@@ -9126,6 +9126,31 @@ weekday 08:00, changed: 461.8
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>And this one?</h2>
+<div class="ask">The message says <strong>"Speed up loading"</strong>. The diff has one changed line, and the figure looks the same as before.<pre><span class="del">-    d = load_hourly()</span>
+<span class="add">+    d = load_hourly().dropna()   # cleaner and faster</span></pre>What do you do?</div>
+<ol type="A"><li>Accept it. The figure did not change.</li><li>Accept it. Rows without a value are useless anyway.</li><li>Do not accept it yet. Ask why hours without a count should disappear.</li></ol>
+</div>
+</div>
+</div>
+</div><div class="fragment">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c084">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<div class="key"><strong>C.</strong> <code>dropna()</code> throws away every hour without a count. The averages stay the same, so nobody notices. But from now on the program can no longer say how many hours were missing.</div>
+</div>
+</div>
+</div>
+</div></div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c085">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>Undoing things without fear</h2>
 <table>
 <thead>
@@ -9166,7 +9191,7 @@ weekday 08:00, changed: 461.8
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c084">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c087">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9176,7 +9201,7 @@ weekday 08:00, changed: 461.8
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c085">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c088">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9209,7 +9234,7 @@ if __name__ == "__main__":
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c086">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c089">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9233,9 +9258,9 @@ grep<span class="w"> </span><span class="s2">"^YEAR"</span><span class="w"> </sp
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>95b4505 Revert "Show 2019, the last full year before the pandemic"
-ffb7f5a Show 2019, the last full year before the pandemic
-078b3b0 Start from the course project
+<pre>4e15a82 Revert "Show 2019, the last full year before the pandemic"
+0f8b5eb Show 2019, the last full year before the pandemic
+6e82918 Start from the course project
 YEAR = 2025  # TODO: choose a complete calendar year.
 </pre>
 </div>
@@ -9243,7 +9268,7 @@ YEAR = 2025  # TODO: choose a complete calendar year.
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c088">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c091">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9257,7 +9282,7 @@ YEAR = 2025  # TODO: choose a complete calendar year.
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c090">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c093">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9268,7 +9293,7 @@ YEAR = 2025  # TODO: choose a complete calendar year.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c091">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c094">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9459,200 +9484,30 @@ DS.stepper('w1-graph-r',{frames:F,draw,delay:2600})})()&lt;/script&gt;
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c093">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Live: two people change the same line</h2>
-<p>One change on the branch <code>rain</code>, another one on <code>main</code>.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c094">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span>%%bash
-git<span class="w"> </span>switch<span class="w"> </span>-q<span class="w"> </span>-c<span class="w"> </span>rain
-perl<span class="w"> </span>-pi<span class="w"> </span>-e<span class="w"> </span><span class="s1">'s/title=f"Fremont Bridge, /title=f"Dry days only, /'</span><span class="w"> </span>labs/lab1_figure.py
-git<span class="w"> </span>commit<span class="w"> </span>-q<span class="w"> </span>-am<span class="w"> </span><span class="s2">"Title for the dry-day version"</span>
-git<span class="w"> </span>switch<span class="w"> </span>-q<span class="w"> </span>main
-perl<span class="w"> </span>-pi<span class="w"> </span>-e<span class="w"> </span><span class="s1">'s/title=f"Fremont Bridge, /title=f"Fremont Bridge, Seattle, /'</span><span class="w"> </span>labs/lab1_figure.py
-git<span class="w"> </span>commit<span class="w"> </span>-q<span class="w"> </span>-am<span class="w"> </span><span class="s2">"Name the city in the title"</span>
-git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--all<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">4</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>* 54a9ec8 Name the city in the title
-| * 5e0fca2 Title for the dry-day version
-|/  
-* 95b4505 Revert "Show 2019, the last full year before the pandemic"
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c095">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span>%%bash
-git<span class="w"> </span>merge<span class="w"> </span>rain<span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nb">true</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Auto-merging labs/lab1_figure.py
-CONFLICT (content): Merge conflict in labs/lab1_figure.py
-Automatic merge failed; fix conflicts and then commit the result.
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c097">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c096">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>A conflict is a question</h2>
-<p>Both sides changed the same place. Git has the text of both. It does not have your intention.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c098">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span>%%bash
-grep<span class="w"> </span>-A<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="s2">"&lt;&lt;&lt;&lt;&lt;&lt;&lt;"</span><span class="w"> </span>labs/lab1_figure.py<span class="w"> </span><span class="p">|</span><span class="w"> </span>cut<span class="w"> </span>-c<span class="w"> </span><span class="m">1</span>-88
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+<p>Two people changed the <strong>same line</strong>. On <code>main</code> the title now names the city. On the branch <code>rain</code> it says "Dry days only". <code>git merge rain</code> stops and writes both versions into the file:</p>
+<pre><span class="dim">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</span>
     ax.set(title=f"Fremont Bridge, Seattle, {YEAR}", xlabel="hour of day",
-=======
+<span class="dim">=======</span>
     ax.set(title=f"Dry days only, {YEAR}", xlabel="hour of day",
-&gt;&gt;&gt;&gt;&gt;&gt;&gt; rain
-           ylabel="mean recorded count per hour", ylim=(0, None))
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c099">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<span class="dim">&gt;&gt;&gt;&gt;&gt;&gt;&gt; rain</span></pre>
 <ol>
-<li>Edit the file until it says what you want. Delete the three marker lines.</li>
+<li>Git has the text of both. It does not have your intention. Decide what the line should say, and delete the three marker lines.</li>
 <li><strong>Run the code.</strong> A file without markers can still be wrong.</li>
 <li><code>git add</code> the file and <code>git commit</code>.</li>
 </ol>
-</div>
-</div>
-</div>
-</div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c101">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Live: answer the question</h2>
-<p>We keep the title from <code>main</code>. Normally you do this in an editor.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c102">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span>%%bash
-perl<span class="w"> </span>-0pi<span class="w"> </span>-e<span class="w"> </span><span class="s1">'s/&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD\n(.*?)=======\n.*?&gt;&gt;&gt;&gt;&gt;&gt;&gt; rain\n/$1/s'</span><span class="w"> </span>labs/lab1_figure.py
-grep<span class="w"> </span>-n<span class="w"> </span><span class="s2">"title="</span><span class="w"> </span>labs/lab1_figure.py
-uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>labs/lab1_figure.py
-git<span class="w"> </span>commit<span class="w"> </span>-q<span class="w"> </span>-am<span class="w"> </span><span class="s2">"Merge rain, keep the general title"</span>
-git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span><span class="p">|</span><span class="w"> </span>head<span class="w"> </span>-n<span class="w"> </span><span class="m">6</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>34:    ax.set(title=f"Fremont Bridge, Seattle, {YEAR}", xlabel="hour of day",
-timestamp  weekday  weekend
-timestamp                  
-8            428.9     61.9
-17           372.8    142.1
-*   4c5dfc2 Merge rain, keep the general title
-|\  
-| * 5e0fca2 Title for the dry-day version
-* | 54a9ec8 Name the city in the title
-|/  
-* 95b4505 Revert "Show 2019, the last full year before the pandemic"
-</pre>
-</div>
+<p>An agent can do all three steps for you. It cannot know which title you want.</p>
 </div>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c104">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c098">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9700,7 +9555,7 @@ git pull              fetch their commits and combine
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c106">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c100">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9711,7 +9566,7 @@ git pull              fetch their commits and combine
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c107">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c101">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9751,7 +9606,7 @@ clone:
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c108">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c102">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9762,7 +9617,7 @@ clone:
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c110">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c104">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9776,7 +9631,7 @@ clone:
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c112">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c106">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9824,7 +9679,7 @@ clone:
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c114">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c108">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9835,7 +9690,7 @@ clone:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c115">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c109">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10021,7 +9876,7 @@ DS.slider('w1-lock-s',{label:'Months later',min:0,max:24,value:12,on:go});go(12)
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c111">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10031,7 +9886,7 @@ DS.slider('w1-lock-s',{label:'Months later',min:0,max:24,value:12,on:go});go(12)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c118">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c112">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10062,7 +9917,7 @@ entries in the lock file: 154
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c119">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c113">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10091,7 +9946,7 @@ uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </sp
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c114">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10123,7 +9978,7 @@ uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </sp
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c116">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10154,7 +10009,7 @@ Data: City of Seattle, snapshot of 2026-11-30, in data/raw/
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c118">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10165,7 +10020,7 @@ Data: City of Seattle, snapshot of 2026-11-30, in data/raw/
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c125">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c119">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10203,7 +10058,7 @@ timestamp
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10214,7 +10069,7 @@ timestamp
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c128">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10225,7 +10080,7 @@ timestamp
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c129">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c123">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10260,7 +10115,7 @@ API_KEY=not-a-real-key-123
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c130">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10271,7 +10126,7 @@ API_KEY=not-a-real-key-123
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c132">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10294,7 +10149,7 @@ uv run python labs/lab1_figure.py
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c128">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10339,7 +10194,7 @@ uv run python labs/lab1_figure.py
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c136">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c130">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10391,7 +10246,7 @@ uv run python labs/lab1_figure.py
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c132">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10404,7 +10259,7 @@ uv run python labs/lab1_figure.py
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10415,7 +10270,45 @@ uv run python labs/lab1_figure.py
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c141">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What do I still learn, if an AI can do it?</h2>
+<table>
+<thead>
+<tr>
+<th>Be able to do it yourself</th>
+<th>Be able to read it</th>
+<th>Give it to an AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>read a diff, line by line</td>
+<td>the markers of a conflict</td>
+<td>options that you use once a year</td>
+</tr>
+<tr>
+<td>commit, and say <em>why</em></td>
+<td>the lock file of the libraries</td>
+<td>a first draft of the README</td>
+</tr>
+<tr>
+<td>rerun the work in an empty folder</td>
+<td>a longer shell command</td>
+<td>the <code>.gitignore</code> file</td>
+</tr>
+</tbody>
+</table>
+<div class="key">An AI can write <em>what</em> changed. <strong>Why</strong> it changed, and whether you accept it, is your part.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10511,6 +10404,7 @@ body.rise-enabled .reveal section:has(.tight) .CodeMirror,body.rise-enabled .rev
 /* coloured code inside a dark box: light text, readable comments */
 .reveal .jp-MarkdownOutput pre span:not(.add):not(.del):not(.dim),.reveal .text_cell_render pre span:not(.add):not(.del):not(.dim){color:inherit!important;background:none!important}
 .reveal .jp-MarkdownOutput pre span[class^="c"]:not(.cm-variable):not(.cm-keyword):not(.cm-def),.reveal .text_cell_render pre .cm-comment{color:#9fd3b4!important}
+:is(#none-a#none-b#none-c,html) :is(pre,code),:is(#none-a#none-b#none-c,html) :is(pre,code) *{font-variant-ligatures:none!important;font-feature-settings:'calt' 0,'liga' 0!important}
 </style></body>
 <script>
 require(

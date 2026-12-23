@@ -9772,52 +9772,37 @@ else text(320,280,f.k&gt;=3&amp;&amp;!available?'Blocked: hpq unavailable':'Read
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Live: the same proof in Lean</h2>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c112">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="o">%%</span><span class="k">lean</span>
-def keep (p : Nat → Bool) : List Nat → List Nat        -- a filter, defined step by step
-  | []      =&gt; []
-  | a :: xs =&gt; if p a then a :: keep p xs else keep p xs
-
-theorem never_longer (p : Nat → Bool) (xs : List Nat) :
-    (keep p xs).length ≤ xs.length := by
-  induction xs with
-  | nil =&gt; simp [keep]                                  -- the empty list
-  | cons a xs ih =&gt; cases h : p a &lt;;&gt; simp [keep, h] &lt;;&gt; omega   -- one more element
-
-#eval keep (fun n =&gt; n &gt; 2) [3, 1, 4, 1, 5]
-#print axioms never_longer
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>[3, 4, 5]
-'never_longer' depends on axioms: [propext, Quot.sound]
-</pre>
-</div>
+<h2>Three objections from an AI</h2>
+<p><strong>Claim:</strong> for every price from 0 to 1000, the old shop program (10% off if <code>price &gt; 50</code>) and the new one (10% off if <code>price &gt;= 50</code>) charge the same.</p>
+<p>You asked an AI to attack this claim. It found three "problems":</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Objection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>"For the price −5 the two programs give different results."</td>
+</tr>
+<tr>
+<td>2</td>
+<td>"For the price 50 the old program charges 50 and the new one 45."</td>
+</tr>
+<tr>
+<td>3</td>
+<td>"For unusual prices there could be rounding differences."</td>
+</tr>
+</tbody>
+</table>
+<div class="ask">For each one: does it refute the claim, does it not, or can you not tell yet?</div>
 </div>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c114">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c113">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9831,7 +9816,7 @@ theorem never_longer (p : Nat → Bool) (xs : List Nat) :
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c116">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c115">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9842,7 +9827,7 @@ theorem never_longer (p : Nat → Bool) (xs : List Nat) :
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c117">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c116">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9881,7 +9866,7 @@ theorem my_sort_is_correct (xs : List Nat) : ordered (my_sort xs) := by
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c118">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9892,7 +9877,7 @@ theorem my_sort_is_correct (xs : List Nat) : ordered (my_sort xs) := by
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c119">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9905,7 +9890,7 @@ theorem my_sort_is_correct (xs : List Nat) : ordered (my_sort xs) := by
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c121">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9916,7 +9901,7 @@ theorem my_sort_is_correct (xs : List Nat) : ordered (my_sort xs) := by
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c123">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9926,7 +9911,7 @@ theorem my_sort_is_correct (xs : List Nat) : ordered (my_sort xs) := by
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c124">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c123">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9959,7 +9944,7 @@ theorem everything_is_fine : 1 = 2 := by
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c125">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9972,7 +9957,7 @@ theorem everything_is_fine : 1 = 2 := by
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c127">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10010,7 +9995,7 @@ theorem everything_is_fine : 1 = 2 := by
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c129">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c128">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10024,18 +10009,16 @@ theorem everything_is_fine : 1 = 2 := by
 </ul>
 </li>
 <li><strong>Find the silly function.</strong> Claim: "<code>largest(xs)</code> returns a number that is at least as large as every element of <code>xs</code>." Which useless function satisfies this? (The list is not empty.)</li>
-<li><strong>Lean.</strong> Open <a href="https://live.lean-lang.org">live.lean-lang.org</a> and replace <code>sorry</code> by two or three lines:</li>
+<li><strong>Read a statement.</strong> An AI sends a function <code>dedupe</code>, which should remove repeated values from a list, and a theorem that Lean accepts:</li>
 </ol>
-<div class="highlight"><pre><span></span>theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
-  constructor
-  · sorry      -- h.1 is the first part of h, h.2 the second
-  · sorry
+<div class="highlight"><pre><span></span>theorem dedupe_ok (xs : List Nat) : (dedupe xs).length ≤ xs.length
 </pre></div>
+<p>Which useless <code>dedupe</code> would pass? What is missing in the statement? Use words, not Lean.</p>
 </div>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c131">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c130">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10045,11 +10028,12 @@ theorem everything_is_fine : 1 = 2 := by
 <ol>
 <li>One day with rain <strong>and</strong> at least 3,000 crossings.</li>
 <li>A function that adds up the absolute values, $|x_1|+\dots+|x_n|$. The claim forgot: <em>and the result is an element of the list</em>.</li>
+<li>A function that returns the empty list. Missing: <em>no value appears twice</em>, and <em>the result has exactly the values of the input</em>.</li>
 </ol>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c132">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c131">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10058,10 +10042,10 @@ theorem everything_is_fine : 1 = 2 := by
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="o">%%</span><span class="k">lean</span>
-theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
-  constructor
-  · exact h.2
-  · exact h.1
+def dedupe (_xs : List Nat) : List Nat := []
+
+theorem dedupe_ok (xs : List Nat) : (dedupe xs).length ≤ xs.length := by
+  simp [dedupe]
 </pre></div>
 </div>
 </div>
@@ -10081,7 +10065,7 @@ theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10128,7 +10112,7 @@ theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c136">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10141,7 +10125,7 @@ theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10152,7 +10136,45 @@ theorem swap (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c139">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What do I still learn, if an AI can do it?</h2>
+<table>
+<thead>
+<tr>
+<th>Be able to do it yourself</th>
+<th>Be able to read it</th>
+<th>Give it to an AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>look for a counterexample</td>
+<td>a property test</td>
+<td>finding the proof</td>
+</tr>
+<tr>
+<td>read the statement of a theorem</td>
+<td>a question to Z3</td>
+<td>translating a rule into Z3</td>
+</tr>
+<tr>
+<td>say what the claim is about</td>
+<td>a short Lean proof</td>
+<td>many random inputs</td>
+</tr>
+</tbody>
+</table>
+<div class="key">A machine can check the proof. <strong>You</strong> check that it proves what you wanted.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10244,6 +10266,7 @@ body.rise-enabled .reveal section:has(.tight) .CodeMirror,body.rise-enabled .rev
 /* coloured code inside a dark box: light text, readable comments */
 .reveal .jp-MarkdownOutput pre span:not(.add):not(.del):not(.dim),.reveal .text_cell_render pre span:not(.add):not(.del):not(.dim){color:inherit!important;background:none!important}
 .reveal .jp-MarkdownOutput pre span[class^="c"]:not(.cm-variable):not(.cm-keyword):not(.cm-def),.reveal .text_cell_render pre .cm-comment{color:#9fd3b4!important}
+:is(#none-a#none-b#none-c,html) :is(pre,code),:is(#none-a#none-b#none-c,html) :is(pre,code) *{font-variant-ligatures:none!important;font-feature-settings:'calt' 0,'liga' 0!important}
 </style></body>
 <script>
 require(
