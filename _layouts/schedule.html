@@ -2,10 +2,6 @@
 layout: default
 ---
 
-<header class="post-header">
-    <h1 class="post-title">Schedule</h1>
-</header>
-
 {{ content }}
 
 <div class="home" style="font-size: 0.8em;">
@@ -20,8 +16,7 @@ layout: default
         {% assign all_assignment_dues = site.assignments | map: "due_event" %}
 
         {% assign all_events = site.events | concat: site.lectures %}
-        {% assign all_events = all_events | concat: site.assignments %}
-        {% assign all_events = all_events | concat: all_assignment_dues %}
+                {% assign all_events = all_events | concat: all_assignment_dues %}
         {% assign all_events_sorted = all_events | sort: 'date' %}
 
         {% for event in all_events_sorted %}

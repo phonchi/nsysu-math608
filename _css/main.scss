@@ -57,6 +57,12 @@ $on-laptop:        950px;
         "base",
         "layout",
         "syntax-highlighting",
-	    "fancy-image"
+	    "fancy-image",
+        "family"
 ;
 
+
+/* tables written in Markdown */
+.post-content table, .page-content table:has(thead) { display: block; overflow-x: auto; border-collapse: collapse; margin-bottom: 1.6em; }
+.post-content th, .post-content td, .page-content table:has(thead) th, .page-content table:has(thead) td { padding: .5em .9em; border-bottom: 1px solid #dfe7e6; text-align: left; vertical-align: top; }
+.post-content th, .page-content table:has(thead) th { border-bottom: 2px solid #88bdbc; }

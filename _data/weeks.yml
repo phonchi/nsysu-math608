@@ -1,0 +1,9 @@
+# One row per week on the home page. Colours and miniatures come from the self-study site
+# (tools/pages.json and content/_hero/thumb_weekN.svg there, copied to _includes/art).
+- {n: 1, question: "Can a stranger rerun my work?", tools: "Shell, Git, uv", a: "#15553f", b: "#1c7a5a"}
+- {n: 2, question: "What can I delegate, and how do I catch mistakes?", tools: "OpenCode, AGENTS.md, diffs", a: "#432d72", b: "#8a3a5c"}
+- {n: 3, question: "Is the data what I think it is?", tools: "DuckDB, pandas, Pandera", a: "#16467a", b: "#11768a"}
+- {n: 4, question: "Would this happen by chance?", tools: "NumPy, bootstrap, permutation", a: "#5a2458", b: "#8c3044"}
+- {n: 5, question: "Is my model good, or did I fool myself?", tools: "scikit-learn pipelines", a: "#6b3324", b: "#8f5c1c"}
+- {n: 6, question: "What does certainty cost?", tools: "Hypothesis, Z3, Lean 4", a: "#26348a", b: "#2f6fae"}
+- {n: 7, question: "Present, then listen", tools: "Project presentations, guest lecture", a: "#164f58", b: "#3f7038"}

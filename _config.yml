@@ -1,10 +1,10 @@
 # Site settings
 course_name: Practical and Innovative Analytics in Data Science
-course_description: "	This course focuses on the practical aspect of data science in the real world. In the course, students will learn to engage in a real-world project requiring them to apply skills from the entire data science pipeline: preparing, organizing, and transforming data, constructing a model, and evaluating results. Moreover, high-level descriptions of how to apply deep learning for computer vision and natural language problems will also be covered."
-course_semester: "Fall 2024"
+course_description: "A tools course for people who want to be believed. Each week you make a claim about real data, look for the cheapest test that could prove it wrong, and keep a result that others can rebuild. Six weeks of shell and Git, coding agents, SQL, simulation, honest models and proof, a guest lecture, and two weeks at the University of Washington in Seattle."
+course_semester: "Spring 2027"
 
 baseurl: "/nsysu-math608" # the subpath of your site, e.g. /blog/
-url: "https://phonchi.github.io/" # the base hostname & protocol for your site
+url: "https://phonchi.github.io" # the base hostname & protocol for your site
 
 schoolname: "National Sun Yat-Sen University"
 schoolurl: "https://www.nsysu.edu.tw/"
@@ -17,6 +17,9 @@ address: |
 # Set your Google Analytics tracking ID (set up yours at http://www.google.com/analytics/)
 # google_analytics: UA-XXXXXXXX-X
 
+# Interactive self-study site
+selfstudy: "https://phonchi.github.io/ds-tools-selfstudy"
+
 ### Do not change the followings unless you know what you are doing ###
 
 # Build settings
@@ -27,14 +30,16 @@ permalink: blog/:year/:month/:title
 excerpt_separator: "<!--more-->"
 
 include: ['_images', '_css']
-exclude: ['develop']
+exclude: ['develop', 'README.md', 'Gemfile', 'Gemfile.lock', 'LICENSE']
 
-dateformat: "%m/%d/%Y"
+dateformat: "%-d %B %Y"
+
+timezone: Asia/Taipei
 
 future: true
 collections:
     events:
-        output: true
+        output: false
     lectures:
         output: true
     assignments:

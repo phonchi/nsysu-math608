@@ -1,6 +1,8 @@
 ---
-layout: assignments
+layout: page
 title: Assignments
 permalink: /assignments/
 ---
-You can download the assignments here. Also check out each assignment page for any additional info.
+**To be determined.** The assignments and the final project will be posted here during the semester, with their dates and instructions.
+
+There is no weekly homework. The weights are on the [grading page]({{ site.baseurl }}/grading/).

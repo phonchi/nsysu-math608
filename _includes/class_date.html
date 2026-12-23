@@ -1,0 +1,1 @@
+{% assign off = site.data.calendar.wednesday_offset | times: 86400 %}{% assign wed = include.date | date: "%s" | plus: off %}{% assign m1 = include.date | date: "%B" %}{% assign m2 = wed | date: "%B" %}{{ include.date | date: "%-d" }}{% if m1 != m2 %} {{ m1 }}{% endif %} and {{ wed | date: "%-d %B %Y" }}<br class="date-spliter"/> Monday and Wednesday

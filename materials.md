@@ -6,6 +6,26 @@ permalink: /materials/
 
 <!---{% include image.html url="/_images/cover2.jpg" width=175 align="right" %}--->
 
+## This course
+
+* [Self-study site: Claim, Check, Ship]({{ site.selfstudy }}/)
+* [Cheatsheet]({{ site.selfstudy }}/cheatsheet.html)
+
+### Optional toolbox
+* [Cleaning and feature recipes]({{ site.selfstudy }}/cleaning.html)
+* [Tuning and experiment tracking]({{ site.selfstudy }}/tuning.html)
+* [Serving a model]({{ site.selfstudy }}/serving.html)
+* [MCP, skills and local models]({{ site.selfstudy }}/agent_extensions.html)
+* [Several agents at once]({{ site.selfstudy }}/multi_agent.html)
+* [The verification landscape]({{ site.selfstudy }}/verification.html)
+* [Colab, Kaggle and finding data]({{ site.selfstudy }}/finding_data.html)
+
+### Tools
+* [Git](https://git-scm.com/book/en/v2), [uv](https://docs.astral.sh/uv/), [OpenCode](https://opencode.ai/docs/)
+* [DuckDB](https://duckdb.org/docs/), [Pandera](https://pandera.readthedocs.io/), [Hypothesis](https://hypothesis.readthedocs.io/)
+* [Z3 guide](https://microsoft.github.io/z3guide/), [Lean in the browser](https://live.lean-lang.org/), [Theorem Proving in Lean 4](https://lean-lang.org/theorem_proving_in_lean4/)
+* [ruptures](https://centre-borelli.github.io/ruptures-docs/)
+
 ## Book
 
 * [Companion book](https://phonchi.github.io/PDS_book/)
@@ -30,7 +50,7 @@ permalink: /materials/
 * [Anaconda](https://www.anaconda.com/products/individual)
 * [Google colab](https://colab.research.google.com/notebooks/intro.ipynb#recent=true)
 * [Kaggle notebook](https://www.kaggle.com/docs/notebooks)
-* [Google Compute Platform](https://cloud.google.com/compute/?hl=zh-tw&utm_source=google&utm_medium=cpc&utm_campaign=japac-TW-all-en-dr-bkws-all-super-trial-e-dr-1009882&utm_content=text-ad-none-none-DEV_c-CRE_505011867580-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Compute%20~%20Compute%20Engine_Global%20gap%20analysis-KWID_43700060665793260-aud-970366092687%3Akwd-79074740958&userloc_9040321-network_g&utm_term=KW_google%20compute%20platform&gclid=Cj0KCQiAxoiQBhCRARIsAPsvo-w6mftRVH4i5i0CzYvKrwngH0vPrsJubKHnVVvteKCtX3e531tx1AAaAjrBEALw_wcB&gclsrc=aw.ds)
+* [Google Compute Engine](https://cloud.google.com/compute)
 
 ## MOOC or lectures
 * [Virgilio](https://virgili0.github.io/Virgilio/#table-of-contents)
@@ -47,10 +67,9 @@ permalink: /materials/
 * [Stanford CS224n: Natural Language Processing with Deep Learning](https://www.youtube.com/watch?v=8rXD5-xhemo&list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z)
 
 ### Dataset search
-* [政府資料開放平台](https://data.gov.tw/)
+* [Taiwan Government Open Data](https://data.gov.tw/)
 * [Kaggle](https://www.kaggle.com/datasets)
 * [Google dataset search](https://datasetsearch.research.google.com/)
-* [Paperwithcode](https://paperswithcode.com/datasets)
 * [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
 * [Amazon’s AWS datasets](https://registry.opendata.aws/)
 
@@ -64,7 +83,7 @@ permalink: /materials/
 * [Learn X in Y minutes](https://learnxinyminutes.com/docs/python/)
 * [Kaggle Python tutorial](https://www.kaggle.com/learn/python)
 * [Python for everybody](https://www.py4e.com/)
-* [Python 台灣社群](http://python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B)
+* [Python community in Taiwan (Chinese)](http://python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B)
 
 ### Learning Python libraries
 * [Python scientific computing](https://scipy-lectures.org/)

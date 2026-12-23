@@ -6,7 +6,7 @@ layout: page
 
 <ul id="archive">
 {% for lecture in site.lectures %}
-<li class="archiveposturl" style="background: transparent">
+<li class="archiveposturl" style="background: transparent; margin-bottom: 1.4em">
 <div class="lecture-container">
     {% if lecture.thumbnail %}
     <div class="thumbnail">
@@ -18,7 +18,7 @@ layout: page
     <div class="content">
         <span style="font-weight: bold;">{{ lecture.title }}</span><br>
 
-        <strong>tl;dr:</strong> {{ lecture.tldr }}
+        {{ lecture.tldr }}
         <br/>
         <strong>
         {% include lecture_links.html lecture=lecture %}
