@@ -2,6 +2,27 @@
 layout: home
 ---
 
+## What you will learn
+
+**In this course you learn to check a result before you trust it, whether it comes from you or from an AI program, and to show other people your evidence.** This matters more than before. AI can write code, database queries and even proofs in seconds. Some of them are wrong, and the wrong ones often look as good as the right ones.
+
+After the course you can
+
+<div class="goals">
+<div><small>Week 1</small><b>Make your work repeatable</b><p>Hand over a folder that a stranger can run to get the same numbers.</p></div>
+<div><small>Week 2</small><b>Work with an AI coding agent</b><p>Give it a clear task, test what it wrote, and find its mistakes before you accept the code.</p></div>
+<div><small>Weeks 3 to 5</small><b>Check data and conclusions</b><p>Notice when a table counts things twice, when a difference could be only luck, and when a model looks better than it is.</p></div>
+<div><small>Week 6</small><b>Know what a check can prove</b><p>Explain what you learn from testing examples, from searching for a counterexample, and from a proof, and what each of them leaves open.</p></div>
+</div>
+
+**What you need:** first-year calculus, linear algebra and one basic programming course. No experience with statistics, SQL, Git or a terminal is required. The course teaches these from the beginning.
+
+**What this course is not:** a tour of machine learning algorithms. The models stay simple, so that you can see how to check them.
+
+**The data:** most examples use one real data set, the number of bicycles that cross a bridge in Seattle in every hour since 2012.
+
+## Where to start
+
 <div class="starts">
 <a href="#before-you-enrol"><b>New to the course?</b>Read the conditions before you enrol. Two weeks abroad are required.</a>
 <a href="{{ site.selfstudy }}/setup.html"><b>Before week 1</b>Set up your computer. It takes 60 to 90 minutes.</a>
@@ -14,7 +35,7 @@ layout: home
 The dates are provisional. Everything marked *to be determined* will be announced here.
 
 <div class="weekmap">
-{% for w in site.data.weeks %}{% assign lec = site.lectures | where: "week", w.n | first %}{% capture art %}art/week{{ w.n }}.svg{% endcapture %}<div class="wk" style="--hero-a:{{ w.a }};--hero-b:{{ w.b }}"><a class="wk-t" href="{{ site.selfstudy }}/week{{ w.n }}.html" tabindex="-1" aria-hidden="true">{% include {{ art }} %}</a><div><small>Week {{ w.n }}, {% assign off = site.data.calendar.wednesday_offset | times: 86400 %}{{ lec.date | date: "%-d %B" }} and {% assign d2 = lec.date | date: "%s" | plus: off %}{% if lec.second %}{% assign d2 = lec.second %}{% endif %}{{ d2 | date: "%-d %B" }}</small><h3>{{ w.question }}</h3><p>{{ w.tools }}</p></div><div class="wk-l"><a class="main" href="{{ site.selfstudy }}/week{{ w.n }}.html">Chapter {{ w.n }}</a>{% if w.n < 7 %}<a href="{{ site.selfstudy }}/lab{{ w.n }}.html">Lab {{ w.n }}</a>{% endif %}</div></div>
+{% for w in site.data.weeks %}{% assign lec = site.lectures | where: "week", w.n | first %}{% capture art %}art/week{{ w.n }}.svg{% endcapture %}<div class="wk" style="--hero-a:{{ w.a }};--hero-b:{{ w.b }}"><a class="wk-t" href="{{ site.selfstudy }}/week{{ w.n }}.html" tabindex="-1" aria-hidden="true">{% include {{ art }} %}</a><div><small>Week {{ w.n }}, {% assign off = site.data.calendar.wednesday_offset | times: 86400 %}{{ lec.date | date: "%-d %B" }} and {% assign d2 = lec.date | date: "%s" | plus: off %}{% if lec.second %}{% assign d2 = lec.second %}{% endif %}{{ d2 | date: "%-d %B" }}</small><h3>{{ w.question }}</h3><p>{{ w.learn }}</p><p class="wk-tools">{{ w.tools }}</p></div><div class="wk-l"><a class="main" href="{{ site.selfstudy }}/week{{ w.n }}.html">Chapter {{ w.n }}</a>{% if w.n < 7 %}<a href="{{ site.selfstudy }}/lab{{ w.n }}.html">Lab {{ w.n }}</a>{% endif %}</div></div>
 {% endfor %}</div>
 
 <div class="notice" markdown="1">

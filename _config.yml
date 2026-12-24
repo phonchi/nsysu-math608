@@ -1,6 +1,6 @@
 # Site settings
 course_name: Practical and Innovative Analytics in Data Science
-course_description: "A tools course for people who want to be believed. Each week you make a claim about real data, look for the cheapest test that could prove it wrong, and keep a result that others can rebuild. Six weeks of shell and Git, coding agents, SQL, simulation, honest models and proof, a guest lecture, and two weeks at the University of Washington in Seattle."
+course_description: "Learn to check data, code and predictions before you trust them. Claim: say exactly what you think is true. Check: try to prove it wrong. Ship: hand over work that others can run again. Six weeks of shell and Git, AI coding agents, SQL, simulation, honest models and proof, a guest lecture, and a required two-week visit to the University of Washington in Seattle."
 course_semester: "Spring 2027"
 
 baseurl: "/nsysu-math608" # the subpath of your site, e.g. /blog/

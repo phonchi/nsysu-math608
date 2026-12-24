@@ -49,6 +49,10 @@ ul#archive li.archiveposturl{background:var(--card)!important;border:1px solid v
 @media(prefers-reduced-motion:reduce){.hk{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
 
 @media(min-width:761px){.page-content table:has(thead){display:table!important;width:100%}}
+/* learning goals and weekly topics on the home page */
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 2.2rem;margin:1rem 0 1.6rem}.goals div{border-top:2px solid var(--green);padding-top:.7rem}.goals small{font:600 .8rem var(--mono);color:var(--green)}.goals b{display:block;font:700 1.15rem/1.4 var(--serif);color:var(--ink)}.goals p{margin:.15rem 0 0;font-size:.98rem;line-height:1.6;color:var(--ink-2)}
+.wk p.wk-tools{font:500 .8rem/1.6 var(--mono);color:var(--muted,var(--ink-2));margin-top:.2rem}
+@media(max-width:760px){.goals{grid-template-columns:minmax(0,1fr)}}
 /* assignment list */
 .tasks{display:grid;gap:.7rem;margin:1.2rem 0}
 .page-content .task{display:grid;grid-template-columns:1fr auto;gap:.2rem 1.5rem;align-items:center;padding:1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
