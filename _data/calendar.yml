@@ -1,5 +1,5 @@
-# Class days and times. The `date` in each _lectures file is the Monday of that week; Wednesday is computed.
-# No class: 1 March and 5 April (holidays) with the Wednesdays after them, and the mid-term week of 12 April.
+# Class days and times. The `date` in each _lectures file is the first class of that week. The second is `second`, or else
+# the first day plus `wednesday_offset` days. No class: 1 March, 5 April (holidays), the mid-term week of 12 April.
 wednesday_offset: 2
 class_time: "Monday 17:10 to 18:00, Wednesday 14:10 to 16:00"
 classroom: "to be determined"

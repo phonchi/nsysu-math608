@@ -7445,8 +7445,8 @@ main {
 <p>MATH457 / MATH608, Spring 2027</p>
 <div class="key">Last week: would this happen by chance?<br/>This week: a model gets an excellent score. Is the model good, or is the <em>test</em> too easy?</div>
 <ul>
-<li><strong>Monday:</strong> what a model is, and how to test one</li>
-<li><strong>Wednesday:</strong> tests that cheat without anybody noticing, and how to prevent it</li>
+<li><strong>Wednesday, two hours:</strong> what a model is, how to test one, and tests that cheat without anybody noticing</li>
+<li><strong>Monday, one hour:</strong> forecasts for the next day, and which feature the model uses</li>
 </ul>
 </div>
 </div>
@@ -7482,7 +7482,7 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>What is a model?</h2>
 <p>You want to know how many bicycles will cross the bridge tomorrow. Nobody can look that up. You only have old days.</p>
 </div>
@@ -7721,7 +7721,7 @@ degree 5  largest error on the six days:   0.0   guess for 2 degrees:  3767
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>A brilliant model of nothing</h2>
 <p>A score of 98% makes people stop asking questions. You should know how to produce one from nothing.</p>
 </div>
@@ -8090,7 +8090,7 @@ DS.slider('w5-noise-s',{label:'Noise columns to choose from',min:0,max:7,value:7
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>How bad is a wrong guess?</h2>
 <p>Two forecasts: one is usually close and sometimes terribly wrong, the other is never close and never terrible. Which one is better?</p>
 </div>
@@ -8352,7 +8352,7 @@ DS.slider('w5-fit-s',{label:'Degree',min:0,max:M,value:3,on:v=&gt;{deg=v;go()}})
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>Cross-validation</h2>
 <p>You have 50 rows. If 25 of them become the test set, only 25 are left to learn from.</p>
 </div>
@@ -8705,14 +8705,14 @@ the same in one line: 0.6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Monday in four lines</h2>
+<h2>The first hour in four lines</h2>
 <ul>
 <li>A model is a function fitted to cases whose answer is known. <code>fit</code>, then <code>predict</code>.</li>
 <li>The error on the training set flatters the model. Only cases that had no part in building it can judge it.</li>
 <li>Cross-validation lets every row be a test row once. Its score is an estimate.</li>
 <li><strong>Everything that looks at the answers is part of the model.</strong> In the noise study, the choice of columns looked.</li>
 </ul>
-<div class="ask"><strong>Wednesday:</strong> how to make that mistake hard to repeat, five ways in which a test can cheat, and forecasts for the next day.</div>
+<div class="ask"><strong>After the break:</strong> how to make that mistake hard to repeat, and five ways in which a test can cheat.</div>
 </div>
 </div>
 </div>
@@ -8723,9 +8723,9 @@ the same in one line: 0.6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>Pipelines</h2>
-<p>On Monday a test gave 98% on random numbers, because the columns were chosen with the test people. You cannot watch every line of every script. Let the tool do it.</p>
+<p>In the first hour a test gave 98% on random numbers, because the columns were chosen with the test people. You cannot watch every line of every script. Let the tool do it.</p>
 </div>
 </div>
 </div>
@@ -8786,7 +8786,7 @@ average: 0.45
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li>Around 0.5, which is the truth. Monday it was 0.95, with the same data and the same classifier.</li>
+<li>Around 0.5, which is the truth. Before the break it was 0.95, with the same data and the same classifier.</li>
 </ul>
 </div>
 </div>
@@ -9255,7 +9255,7 @@ mean of `yesterday`: scaler 2532 | training years 2532 | 2024 2551
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>A catalogue of leaks</h2>
 <p>A leak never gives an error message. It gives a good score, and a good score is the one result that nobody checks twice.</p>
 </div>
@@ -9582,10 +9582,8 @@ the same model on later data: 0.498
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, second hour</small>
-<h2>Predicting the next day</h2>
-<p>Tomorrow you know nothing about the day after tomorrow. A test in which the model does know it is a test of a different task.</p>
-</div>
+<h2>The final project</h2>
+<p><strong>To be determined.</strong> The description, the dates and what to hand in will be posted on the course website.</p>
 </div>
 </div>
 </div>
@@ -9596,12 +9594,81 @@ the same model on later data: 0.498
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>Wednesday in three lines</h2>
+<ul>
+<li>Every step that learns belongs <strong>inside</strong> the pipeline.</li>
+<li>A leak gives no error message. It gives a good score.</li>
+<li>Ask what the test rows had seen before the test.</li>
+</ul>
+<div class="ask"><strong>Monday:</strong> a forecast for tomorrow, and the feature that the model really uses.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c108">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<div class="sec"><small>Monday</small>
+<h2>Predicting the next day</h2>
+<p>Tomorrow you know nothing about the day after tomorrow. A test in which the model does know it is a test of a different task.</p>
+</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c110">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What we have since Wednesday</h2>
+<table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>In one sentence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Test error</strong></td>
+<td>How wrong is the model on rows that it has never seen?</td>
+</tr>
+<tr>
+<td><strong>Cross-validation</strong></td>
+<td>Each part of the data takes a turn as the exam.</td>
+</tr>
+<tr>
+<td><strong>Pipeline</strong></td>
+<td>All steps that learn are repeated inside every fold.</td>
+</tr>
+<tr>
+<td><strong>Leak</strong></td>
+<td>The test rows, or the future, helped to build the model.</td>
+</tr>
+</tbody>
+</table>
+<div class="ask">Shuffled folds tested our model on a Tuesday. The Monday before it and the Wednesday after it were in the training set. Is that a fair test of a forecast?</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c112">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>Holes or a horizon?</h2>
 <p>Three ways to split 36 days. In each round, count how many test days have training days <em>after</em> them.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c107">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c113">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9789,7 +9856,7 @@ const M=[['Shuffled folds','s'],['Forward in time','f'],['Forward with a gap','g
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c109">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c115">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9801,7 +9868,7 @@ const M=[['Shuffled folds','s'],['Forward in time','f'],['Forward with a gap','g
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c110">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c116">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9837,7 +9904,7 @@ time split,     MAE on the same days:      808
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c111">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9850,7 +9917,7 @@ time split,     MAE on the same days:      808
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c113">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c119">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9862,7 +9929,7 @@ time split,     MAE on the same days:      808
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c114">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c120">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9901,7 +9968,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c115">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c121">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9914,7 +9981,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c123">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9961,7 +10028,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c119">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c125">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9983,7 +10050,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c121">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c127">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10031,13 +10098,13 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c123">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c129">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, second hour</small>
+<div class="sec"><small>Monday</small>
 <h2>Which feature does the model use?</h2>
 <p>More years of weather data cost money. Before you pay, you want to know whether your model looks at the weather at all.</p>
 </div>
@@ -10045,7 +10112,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c125">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c131">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10057,7 +10124,7 @@ mean: {'yesterday': 584, 'last week': 609, 'model': 530}
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c126">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c132">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10096,7 +10163,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c127">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10109,7 +10176,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c129">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10140,7 +10207,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c131">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10184,7 +10251,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c139">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10203,19 +10270,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>The final project</h2>
-<p><strong>To be determined.</strong> The description, the dates and what to hand in will be posted on the course website.</p>
-</div>
-</div>
-</div>
-</div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c141">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10228,7 +10283,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c139">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c143">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10239,7 +10294,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c144">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10277,7 +10332,7 @@ mean_7      MAE rises by  -0.4
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c142">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c146">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10296,8 +10351,7 @@ mean_7      MAE rises by  -0.4
 <ul>
 <li><strong>Review (30 minutes):</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/week5.html">week 5 chapter</a>, the model of nothing, pipelines, and the table of leaks</li>
 <li><strong>Optional practice:</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/lab5.html">Lab 5</a></li>
-<li>No class on 5 and 7 April, and none in the mid-term week, 12 to 16 April.</li>
-<li><strong>Next class: Monday 19 April (provisional).</strong> Week 6: what does certainty cost?</li>
+<li><strong>Next class: Wednesday 31 March (provisional)</strong>, two hours. Week 6: what does certainty cost?</li>
 </ul>
 </div></div>
 </div>

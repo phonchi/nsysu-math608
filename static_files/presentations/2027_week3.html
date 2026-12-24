@@ -7445,8 +7445,8 @@ main {
 <p>MATH457 / MATH608, Spring 2027</p>
 <div class="key">Last week: an agent did the work. How do I check it?<br/>This week: the program is correct. Is the <em>table</em> what I think it is?</div>
 <ul>
-<li><strong>Monday:</strong> what one row stands for, a first language for questions (SQL), and values that are not there</li>
-<li><strong>Wednesday:</strong> putting two tables together, missing hours, and rules that the computer checks</li>
+<li><strong>Wednesday, two hours:</strong> what one row stands for, a first language for questions (SQL), and putting two tables together</li>
+<li><strong>Monday, one hour:</strong> missing hours, and rules that the computer checks</li>
 </ul>
 </div>
 </div>
@@ -7465,7 +7465,7 @@ main {
 <li>No error, no warning. The same code gives the same number on every computer.</li>
 <li>It is about <strong>29 metres of rain a year</strong>. The true value for these days is about 1.2 metres a year.<ul>
 <li>Every line of the program does what it says. The mistake is in what one row of the table stands for.</li>
-<li>On Wednesday we compute this number, and then the right one.</li>
+<li>After the break we compute this number, and then the right one.</li>
 </ul>
 </li>
 </ul>
@@ -7479,7 +7479,7 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>What does one row stand for?</h2>
 <p>You add up a column and get a number. Whether the number means anything depends on what one row of the table is.</p>
 </div>
@@ -7856,7 +7856,7 @@ dates that occur twice:      0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>SQL: asking a table a question</h2>
 <p>Later, much of the data you are given will not be a file. It sits in a database, and most databases are asked in SQL.</p>
 </div>
@@ -8594,7 +8594,7 @@ dates that occur twice:      0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>Values that are not there</h2>
 <p>A counter records 10, then 0, then nothing. Is the average 5 or 3.33? Your report depends on what "nothing" means.</p>
 </div>
@@ -8828,14 +8828,14 @@ total IS NULL          30 rows
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Monday in four lines</h2>
+<h2>The first hour in four lines</h2>
 <ul>
 <li>Say the <strong>grain</strong> before you compute: "one row is one ...". Check the <strong>key</strong>: no value twice.</li>
 <li>A query names the table (FROM), the rows (WHERE) and the columns (SELECT). GROUP BY changes the grain.</li>
 <li><strong><code>count(*)</code> counts rows, <code>count(column)</code> counts values.</strong> Print both.</li>
 <li>NULL is an unanswered question, not a zero. Only <code>IS NULL</code> finds it.</li>
 </ul>
-<div class="ask"><strong>Wednesday:</strong> two tables become one. We compute the 415,569.6 mm of rain, find out where it comes from, and write rules that stop such a table before it reaches a report.</div>
+<div class="ask"><strong>After the break:</strong> two tables become one. We compute the 415,569.6 mm of rain, and find out where it comes from.</div>
 </div>
 </div>
 </div>
@@ -8846,7 +8846,7 @@ total IS NULL          30 rows
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>Putting two tables together</h2>
 <p>The counts are in one table and the rain is in another. To ask whether rain matters, each count needs the weather of its day beside it.</p>
 </div>
@@ -9611,7 +9611,7 @@ dates twice in weather: 0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>The fan-out trap</h2>
 <p>The join was checked and is right. The rain total computed from it is still 24 times too large.</p>
 </div>
@@ -9625,7 +9625,7 @@ dates twice in weather: 0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Live: the total from Monday</h2>
+<h2>Live: the total from the first slide</h2>
 <p>The join that we just checked, and one sum.</p>
 </div>
 </div>
@@ -10191,7 +10191,24 @@ stopped: Merge keys are not unique in right dataset; not a many-to-one merge
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, second hour</small>
+<h2>Wednesday in three lines</h2>
+<ul>
+<li>A join returns one row for each <strong>matching pair</strong>. Count the rows before and after.</li>
+<li><strong>Aggregate first, then join.</strong> Add a value only at its own grain.</li>
+<li><code>validate</code> lets the program stop when a key is there twice.</li>
+</ul>
+<div class="ask"><strong>Monday:</strong> an hour without a count, a zero that is probably not a zero, and rules that the computer checks every time.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<div class="sec"><small>Monday</small>
 <h2>Missing hours</h2>
 <p>The counter was out of order for some hours. Did nobody cross, was the value lost, or is the whole row gone? A sum looks the same in all three cases.</p>
 </div>
@@ -10199,7 +10216,45 @@ stopped: Merge keys are not unique in right dataset; not a many-to-one merge
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What we have since Wednesday</h2>
+<table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>In one sentence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grain</strong></td>
+<td>Say it before you compute: "one row is one ...".</td>
+</tr>
+<tr>
+<td><strong>NULL</strong></td>
+<td>An unanswered question, not a zero. <code>count(*)</code> counts rows, <code>count(column)</code> counts values.</td>
+</tr>
+<tr>
+<td><strong>Join</strong></td>
+<td>One row for each matching pair.</td>
+</tr>
+<tr>
+<td><strong>Fan-out</strong></td>
+<td>The rain of one day was added 24 times. First bring both tables to the same grain, then join.</td>
+</tr>
+</tbody>
+</table>
+<div class="ask">Every hour gets the weather of its day. Which average is still right, and which sum is wrong?</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10233,7 +10288,7 @@ stopped: Merge keys are not unique in right dataset; not a many-to-one merge
 </tbody>
 </table>
 <ul>
-<li>In Monday's table <code>small</code>: Tuesday 8:00 is a 0, Monday 9:00 is a NULL, and Monday 10:00 has no row.</li>
+<li>In Wednesday's table <code>small</code>: Tuesday 8:00 is a 0, Monday 9:00 is a NULL, and Monday 10:00 has no row.</li>
 <li>When the day has other counts, all three leave its sum unchanged.</li>
 <li>An absent row cannot be found by looking at the rows that exist.<ul>
 <li><code>IS NULL</code> reports "no missing counts", and a whole day can still be gone.</li>
@@ -10245,7 +10300,7 @@ stopped: Merge keys are not unique in right dataset; not a many-to-one merge
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10256,7 +10311,7 @@ stopped: Merge keys are not unique in right dataset; not a many-to-one merge
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c123">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c127">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10327,7 +10382,7 @@ absent hours: 0
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c128">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10340,7 +10395,7 @@ absent hours: 0
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c130">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10351,7 +10406,7 @@ absent hours: 0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c127">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c131">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10390,7 +10445,7 @@ absent hours: 0
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c128">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c132">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10403,7 +10458,7 @@ absent hours: 0
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c130">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10414,7 +10469,7 @@ absent hours: 0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c131">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c135">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10476,7 +10531,7 @@ absent hours: 0
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c132">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c136">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10490,13 +10545,13 @@ absent hours: 0
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, second hour</small>
+<div class="sec"><small>Monday</small>
 <h2>Data contracts</h2>
 <p>Yesterday your analysis worked. Today's file has the same columns, but one timestamp is there twice and a count is negative. The script still prints a number.</p>
 </div>
@@ -10504,7 +10559,7 @@ absent hours: 0
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c136">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10553,7 +10608,7 @@ absent hours: 0
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c142">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10564,7 +10619,7 @@ absent hours: 0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c139">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c143">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10598,7 +10653,7 @@ absent hours: 0
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c140">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c144">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10612,7 +10667,7 @@ absent hours: 0
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c142">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c146">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10624,7 +10679,7 @@ absent hours: 0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c143">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c147">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10666,7 +10721,7 @@ the days of zeros: 120 rows pass
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c144">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c148">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10679,7 +10734,7 @@ the days of zeros: 120 rows pass
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c146">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c150">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10699,7 +10754,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c148">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c152">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10709,7 +10764,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c149">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c153">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10777,7 +10832,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c150">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c154">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10792,7 +10847,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c152">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c156">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10845,7 +10900,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c154">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c158">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10858,7 +10913,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c156">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c160">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10869,7 +10924,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c157">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c161">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10907,7 +10962,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c159">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c163">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10927,7 +10982,7 @@ WHERE w.precip_mm &gt;= 1</pre>
 <ul>
 <li><strong>Review (30 minutes):</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/week3.html">week 3 chapter</a>, the sections on what a row means, joining tables and the fan-out trap</li>
 <li><strong>Optional practice:</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/lab3.html">Lab 3</a></li>
-<li><strong>Next class: Monday 22 March (provisional).</strong> Week 4: is it chance?</li>
+<li><strong>Next class: Wednesday 17 March (provisional)</strong>, two hours. Week 4: is it chance?</li>
 </ul>
 </div></div>
 </div>

@@ -1,7 +1,7 @@
 ---
 type: lecture
 week: 7
-date: 2027-04-26T00:00:00+08:00
+date: 2027-04-19T00:00:00+08:00
 title: "Week 7: Project presentations and guest lecture"
 tldr: "Project presentations and a guest lecture are planned for this week. The details are to be determined."
 hide_from_announcments: true

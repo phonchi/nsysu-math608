@@ -1,6 +1,6 @@
 <div class="col col-1" data-label="Event">Lecture</div>
 <div class="col col-1-2" data-label="Date">
-    {% include class_date.html date=include.event.date %}
+    {% include class_date.html date=include.event.date second=include.event.second %}
 </div>
 <div class="col col-2" data-label="Description">
     {{ include.event.title }}

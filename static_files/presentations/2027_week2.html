@@ -7445,8 +7445,8 @@ main {
 <p>MATH457 / MATH608, Spring 2027</p>
 <div class="key">Last week: can a stranger rerun my work?<br/>This week: a stranger does the work <em>for</em> me. How do I know that it is right?</div>
 <ul>
-<li><strong>Monday:</strong> what an agent is, and how to turn a question into a task</li>
-<li><strong>Wednesday:</strong> the brief, the tests, and reading what comes back</li>
+<li><strong>Wednesday, two hours:</strong> what an agent is, how to turn a question into a task, the brief and the tests</li>
+<li><strong>Monday, one hour:</strong> reading what comes back</li>
 </ul>
 </div>
 </div>
@@ -7480,7 +7480,7 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>What is an agent?</h2>
 <p>It types commands on your computer. You should know what is doing the typing, and who says yes.</p>
 </div>
@@ -7876,7 +7876,7 @@ const P=[['allow','edit: allow'],['ask','edit: ask (the project)'],['deny','ask,
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Monday</small>
+<div class="sec"><small>Wednesday, first hour</small>
 <h2>From a question to a task</h2>
 <p>"Bring something to eat," you say. Your friend does not know that you are allergic to nuts, and that there are six of you.</p>
 </div>
@@ -8595,14 +8595,14 @@ const b=Q.slice(1).map((t,i)=&gt;DS.button('w2-brief-m',(i+1)+'. '+t,x=&gt;{on[i
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2>Monday in four lines</h2>
+<h2>The first hour in four lines</h2>
 <ul>
 <li>An agent is a model with tools in a loop. It acts on your real files.</li>
 <li>What it says is a claim. A diff, a test run or a row count is a record.</li>
 <li>A vague question has many reasonable answers. Your task text decides which one you get.</li>
 <li>Write down what is forbidden, and what must be true, before you see the result.</li>
 </ul>
-<div class="ask"><strong>Wednesday:</strong> we write the task, write the test, and then find out how a wrong program can look right. If you can, install OpenCode first (<a href="https://phonchi.github.io/ds-tools-selfstudy/setup.html#agent">set-up page</a>).</div>
+<div class="ask"><strong>After the break:</strong> we start OpenCode, write the task, and write the test.</div>
 </div>
 </div>
 </div>
@@ -8613,7 +8613,7 @@ const b=Q.slice(1).map((t,i)=&gt;DS.button('w2-brief-m',(i+1)+'. '+t,x=&gt;{on[i
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>Working with OpenCode</h2>
 <p>The agent asks: "May I run this command?" What are you agreeing to?</p>
 </div>
@@ -8804,7 +8804,7 @@ Precipitation is the daily sum in millimetres.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>The brief</h2>
 <p>It is the mission text. Whatever is missing, the agent will invent.</p>
 </div>
@@ -8850,7 +8850,7 @@ Precipitation is the daily sum in millimetres.
 </tr>
 </tbody>
 </table>
-<div class="ask">Which of Monday's eight readings does each precise sentence rule out?</div>
+<div class="ask">Which of the eight readings from the first hour does each precise sentence rule out?</div>
 </div>
 </div>
 </div>
@@ -8887,7 +8887,7 @@ IF STUCK     If you think that a test is wrong, stop and tell me why.
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, first hour</small>
+<div class="sec"><small>Wednesday, second hour</small>
 <h2>Tests: the condition for "done"</h2>
 <p>"The result is correct," says the agent. Compared with what?</p>
 </div>
@@ -9155,7 +9155,7 @@ uv<span class="w"> </span>run<span class="w"> </span>pytest<span class="w"> </sp
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>dates: 5172 | hours missing: 30
 wet minus dry: -1227.3
-3 passed in 0.48s
+3 passed in 0.56s
 </pre>
 </div>
 </div>
@@ -9201,7 +9201,7 @@ git<span class="w"> </span>status<span class="w"> </span>--short<span class="w">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>4 passed in 0.68s
+<pre>4 passed in 0.73s
 0
 </pre>
 </div>
@@ -9223,13 +9223,30 @@ git<span class="w"> </span>status<span class="w"> </span>--short<span class="w">
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c093">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c092">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div class="sec"><small>Wednesday, second hour</small>
+<h2>Wednesday in three lines</h2>
+<ul>
+<li>A vague question gets a vague program. Write down the goal, the context, the constraints, and when the work is done.</li>
+<li>Compute a small case <strong>by hand</strong>. It is the only judge that does not come from a program.</li>
+<li>Commit before the agent starts.</li>
+</ul>
+<div class="ask"><strong>Monday:</strong> seven programs that look right and are wrong. Can you catch them? You need only a browser.</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c095">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<div class="sec"><small>Monday</small>
 <h2>Reading what comes back</h2>
 <p>All tests pass. Then you see that the agent also edited one of the tests. What can you still trust?</p>
 </div>
@@ -9237,7 +9254,48 @@ git<span class="w"> </span>status<span class="w"> </span>--short<span class="w">
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c095">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c097">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2>What we have since Wednesday</h2>
+<table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The question</strong></td>
+<td>How much lower is the mean daily total on wet days than on dry days? Wet means at least 1.0 mm on the same date.</td>
+</tr>
+<tr>
+<td><strong>The brief</strong></td>
+<td>Keep all 5,172 dates. Drop and fill nothing. Edit only <code>labs/rain_gap.py</code>.</td>
+</tr>
+<tr>
+<td><strong>The script</strong></td>
+<td>prints 5,172 dates, 30 missing hours, and the difference <strong>−1,227.3</strong></td>
+</tr>
+<tr>
+<td><strong>Four tests</strong></td>
+<td>the number of dates, the missing hours, four days computed by hand (−30), and the value −1,227.3</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>All of it is saved in a commit. So an agent may now change the files, and <code>git diff</code> shows every change.</li>
+</ul>
+<div class="ask">Two agents give the same answer. Why is that no proof?</div>
+</div>
+</div>
+</div>
+</div></section></section><section><section>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c099">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9258,7 +9316,7 @@ git<span class="w"> </span>status<span class="w"> </span>--short<span class="w">
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c097">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c101">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9269,7 +9327,7 @@ git<span class="w"> </span>status<span class="w"> </span>--short<span class="w">
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c098">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c102">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9309,7 +9367,7 @@ wet minus dry (per day): -1051.9
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c099">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c103">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9322,7 +9380,7 @@ wet minus dry (per day): -1051.9
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c101">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c105">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9334,7 +9392,7 @@ wet minus dry (per day): -1051.9
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c102">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c106">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9380,7 +9438,7 @@ wet minus dry: -1227.3
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c103">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c107">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9393,18 +9451,18 @@ wet minus dry: -1227.3
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c105">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c109">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2>4. The tests were changed too</h2>
-<p>All green. This is the patch behind the reply from Monday.</p>
+<p>All green. This is the patch behind the reply from the first slide on Wednesday.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c106">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c110">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9444,7 +9502,7 @@ git<span class="w"> </span>restore<span class="w"> </span>.
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c107">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c111">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9455,7 +9513,7 @@ git<span class="w"> </span>restore<span class="w"> </span>.
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c109">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c113">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9465,7 +9523,7 @@ git<span class="w"> </span>restore<span class="w"> </span>.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c110">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c114">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9503,7 +9561,7 @@ wet minus dry: -1227.3
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c111">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c115">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9516,7 +9574,7 @@ wet minus dry: -1227.3
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c113">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9527,7 +9585,7 @@ wet minus dry: -1227.3
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c114">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c118">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9563,7 +9621,7 @@ wet minus dry: -813.5
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c115">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c119">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9576,7 +9634,7 @@ wet minus dry: -813.5
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c117">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c121">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9587,7 +9645,7 @@ wet minus dry: -813.5
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c118">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c122">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9617,7 +9675,7 @@ git<span class="w"> </span>restore<span class="w"> </span>.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c119">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c123">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9655,7 +9713,7 @@ wet minus dry: -1224.6
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c120">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c124">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9668,7 +9726,7 @@ wet minus dry: -1224.6
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c122">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c126">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9679,7 +9737,7 @@ wet minus dry: -1224.6
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c123">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c127">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9878,7 +9936,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c125">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c129">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9896,7 +9954,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c127">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c131">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9949,7 +10007,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c129">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9995,7 +10053,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c131">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c135">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10008,7 +10066,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div><div class="fragment">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c133">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c137">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10019,7 +10077,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 </div>
 </div>
 </div></div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c134">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c138">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10038,7 +10096,7 @@ K.forEach(([k,t])=&gt;{const b=DS.button('w2-net-m',t,x=&gt;{on[k]=!on[k];x.clas
 <ul>
 <li><strong>Review (30 minutes):</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/week2.html">week 2 chapter</a>, the sections on framing the problem and on reviewing a patch</li>
 <li><strong>Optional practice:</strong> <a href="https://phonchi.github.io/ds-tools-selfstudy/lab2.html">Lab 2</a></li>
-<li><strong>Next class: Monday 15 March (provisional).</strong> Week 3: is the data what I think it is?</li>
+<li><strong>Next class: Wednesday 10 March (provisional)</strong>, two hours. Week 3: is the data what I think it is?</li>
 </ul>
 </div></div>
 </div>
